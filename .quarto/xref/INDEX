@@ -1,0 +1,35 @@
+{
+  "index.qmd": {
+    "index.html": "891ea48e"
+  },
+  "intro.qmd": {
+    "intro.html": "0279fc6d"
+  },
+  "preface.qmd": {
+    "preface.html": "582049c0"
+  },
+  "editorial.qmd": {
+    "editorial.html": "ea4d3c0f"
+  },
+  "chapter01.qmd": {
+    "chapter01.html": "fe0e7af3"
+  },
+  "chapter02.qmd": {
+    "chapter02.html": "943c5864"
+  },
+  "chapter03.qmd": {
+    "chapter03.html": "9bf053ac"
+  },
+  "chapter07.qmd": {
+    "chapter07.html": "c4c3bcf2"
+  },
+  "chapter04.qmd": {
+    "chapter04.html": "35a33724"
+  },
+  "chapter05.qmd": {
+    "chapter05.html": "805aba6d"
+  },
+  "chapter06.qmd": {
+    "chapter06.html": "df8ead5c"
+  }
+}

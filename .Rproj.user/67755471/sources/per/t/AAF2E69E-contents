@@ -1,0 +1,29 @@
+project:
+  type: book
+
+book:
+  title: "ওএন্ডএম ম্যানুয়্যাল, ২০২৬"
+  subtitle: "পঞ্চম সংস্করণ, প্রথম খণ্ড"
+  author: "জনপ্রশাসন মন্ত্রণালয়"
+
+  chapters:
+    - index.qmd
+    - editorial.qmd
+    - preface.qmd
+    - chapter01.qmd
+    - chapter02.qmd
+    - chapter03.qmd
+    - chapter04.qmd
+    - chapter05.qmd
+    - chapter06.qmd
+    - chapter07.qmd
+
+format:
+  html:
+    css: styles.css
+    theme: cosmo
+    toc: true
+    toc-title: "সূচিপত্র"
+    toc-location: right
+    toc-depth: 3
+    number-sections: false
