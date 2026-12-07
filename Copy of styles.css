@@ -1,0 +1,188 @@
+/* =========================================
+   O&M MANUAL — QUARTO STYLESHEET
+   ========================================= */
+
+
+/* 1. Bengali typography */
+
+body {
+  font-family: "Noto Serif Bengali", "SolaimanLipi",
+               "Kalpurush", serif;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+
+/* 2. Headings */
+
+h1, h2, h3, h4 {
+  font-family: "Noto Sans Bengali", sans-serif;
+}
+
+h1 {
+  color: #14532d;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+h2 {
+  color: #1e40af;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+h3 {
+  color: #374151;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+/* 3. Text alignment */
+
+.text-center {
+  text-align: center;
+}
+
+.text-end {
+  text-align: right;
+}
+
+
+/* 4. Official clauses */
+
+.official-clause {
+  margin-left: 2em;
+  text-align: justify;
+}
+
+
+/* 5. General tables */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+th {
+  background-color: #14532d;
+  color: white;
+  padding: 12px;
+  --bs-table-bg: #14532d;
+  --bs-table-color: white;
+}
+
+td {
+  border: 1px solid #d1d5db;
+  padding: 10px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f0fdf4;
+  --bs-table-bg: #f0fdf4;
+  --bs-table-striped-bg: #f0fdf4;
+}
+
+
+/* 6. Committee composition tables */
+
+.committee-table table tbody tr:nth-child(even) {
+  background-color: #f0f4f8;
+  --bs-table-bg: #f0f4f8;
+  --bs-table-striped-bg: #f0f4f8;
+}
+
+.committee-table table th {
+  background-color: #1e3a5f;
+  color: white;
+  --bs-table-bg: #1e3a5f;
+  --bs-table-color: white;
+}
+
+
+/* 7. Important government orders */
+
+.important-order {
+  background-color: #f0fdf4;
+  border-left: 5px solid #15803d;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+
+/* 8. Horizontal dividers */
+
+hr {
+  border: 0;
+  border-top: 1px solid #999;
+  margin: 1.5rem 0;
+}
+
+
+/* 9. Highlighted keywords */
+
+.key-term {
+  background-color: #fff3cd;
+  font-weight: bold;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+
+/* 10. Legal terminology */
+
+.legal-term {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+
+/* 11. English-language documents */
+
+div[lang="en"] {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+
+/* 12. Judicial observations */
+
+.court-observations,
+.court-observations[lang="en"] {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-align: justify;
+  padding: 1rem 1.5rem;
+  background-color: #f8f9fa;
+  border-left: 4px solid #64748b;
+}
+
+.court-observations li {
+  margin-bottom: 0.8rem;
+}
+
+
+/* 13. Left navigation sidebar */
+
+#quarto-sidebar {
+  background-color: #f8fafc;
+  font-size: 15px;
+}
+
+
+/* 14. Right-side table of contents */
+
+#TOC {
+  font-size: 14px;
+}
+
+
+/* 15. Active chapter */
+
+.sidebar-item .active {
+  color: #15803d;
+  font-weight: bold;
+}

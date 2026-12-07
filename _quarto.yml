@@ -1,11 +1,21 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - "downloads/*.docx"
 
 book:
   title: "ওএন্ডএম ম্যানুয়্যাল, ২০২৬"
   subtitle: "পঞ্চম সংস্করণ, প্রথম খণ্ড"
   author: "জনপ্রশাসন মন্ত্রণালয়"
+
+  search: true
+  page-navigation: true
+
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
 
   chapters:
     - index.qmd
@@ -18,21 +28,26 @@ book:
     - chapter05.qmd
     - chapter06.qmd
     - chapter07.qmd
-  
-  search: true
-  
-  sidebar:
-    style: docked 
-  
+
+lang: bn
+
 format:
   html:
-    css: styles.css
     theme: cosmo
+    css: styles.css
+
+    mainfont: "Noto Serif Bengali"
+    fontsize: 18px
+    linestretch: 1.8
+
     toc: true
-    toc-title: "সূচিপত্র"
+    toc-title: "এই অধ্যায়ের সূচিপত্র"
     toc-location: right
     toc-depth: 3
+    toc-expand: 2
+
     number-sections: false
     smooth-scroll: true
-    
-lang: bn
+    link-external-newwindow: true
+
+editor: source
